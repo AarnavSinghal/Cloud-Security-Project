@@ -114,7 +114,7 @@ password: patient123
 
 ## Contributors
 
-* Himanshu Khobragade
+* Aarnav Singhal
 
 ---
 
