@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Doctor Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Doctor Dashboard</h1>
+
+<button onclick="logout()">Logout</button>
+
+</header>
+
+
+<div class="container">
+
+
+<!-- Upload Section -->
+
+<div class="card">
+
+<h2>Upload Patient Report</h2>
+
+<input type="file" id="fileInput">
+
+<button onclick="uploadFile()">Upload Report</button>
+
+<p>Allowed files: PDF, PNG, JPG (Max 5MB)</p>
+
+</div>
+
+
+
+<!-- Report List -->
+
+<div class="card">
+
+<h2>Uploaded Reports</h2>
+
+<button onclick="loadFiles()">Refresh List</button>
+
+<ul id="fileList">
+<li>Loading reports...</li>
+</ul>
+
+</div>
+
+
+</div>
+
+
+<!-- Load Supabase before script -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

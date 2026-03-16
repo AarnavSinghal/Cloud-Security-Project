@@ -1,0 +1,87 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+    background:#f4f6fb;
+}
+
+header{
+    background:#1f3c88;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+h2{
+    margin-top:0;
+}
+
+.upload-area{
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+
+button{
+    background:#1f3c88;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#162d66;
+}
+
+.refresh-btn{
+    margin-bottom:15px;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    padding:12px;
+    border-bottom:1px solid #eee;
+}
+
+.info{
+    color:#555;
+    font-size:14px;
+    margin-top:10px;
+}
+
+.security{
+    background:#eef3ff;
+}
+
+.security-list li{
+    border:none;
+    padding:6px 0;
+}
+
+#downloadLink{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+#qrcode{
+    margin-top:20px;
+}

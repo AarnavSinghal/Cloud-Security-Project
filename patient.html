@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Patient Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Patient Dashboard</h1>
+
+<button onclick="logout()">Logout</button>
+
+</header>
+
+
+<div class="container">
+
+<div class="card">
+
+<h2>Your Medical Reports</h2>
+
+<button onclick="loadFiles()">Refresh</button>
+
+<ul id="fileList">
+<li>Loading reports...</li>
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Secure Download</h2>
+
+<p id="downloadLink"></p>
+
+<canvas id="qrcode"></canvas>
+
+<p id="timer"></p>
+
+</div>
+
+</div>
+
+
+<!-- Load libraries before script -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
